@@ -9,6 +9,19 @@
 </p>
 
 <p align="center">
+  <img src="assets/k10-home.jpg" alt="k10-delta agent UI running on a UNIHIKER K10" width="420">
+  <br>
+  <sub>k10-delta agent UI running on a UNIHIKER K10 (df-k10/2.6.0), Dec 15, 2026.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/k10-system-runtime.jpg" alt="K10 SYSTEM / RUNTIME panel" width="280">
+  <img src="assets/k10-trace-execution.jpg" alt="K10 TRACE / EXECUTION panel" width="280">
+  <br>
+  <sub>SYSTEM / RUNTIME and TRACE / EXECUTION panels on the same board, Dec 15, 2026.</sub>
+</p>
+
+<p align="center">
   <img src="reports/k10delta_namespace_chart.png" alt="Bar chart: self-ops is the largest namespace in K10-Δ's 177-tool registry across 32 namespaces, followed by memory, goal, ide, and github" width="720">
   <br>
   <sub>Live tool registry snapshot, generated from the running dashboard.</sub>
