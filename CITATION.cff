@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Smith"
+    given-names: "Jacob C."
+title: "k10-delta"
+version: "0.9.2"
+repository-code: "https://github.com/Jacobcdsmith/k10-delta"
